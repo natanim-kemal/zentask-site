@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://zentask.natanim.dev'),
+  metadataBase: new URL('https://zentask.natanim.com'),
   title: 'ZenTask — Turn intention into finished work',
   description:
     'ZenTask is a quiet task and focus system: capture the thought, protect the hour, and keep a record of what actually got done.',
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     title: 'ZenTask — Turn intention into finished work',
     description:
       'A quiet system for loud minds. Capture, focus, keep a rhythm, and finish with evidence.',
-    url: 'https://zentask.natanim.dev',
+    url: 'https://zentask.natanim.com',
     siteName: 'ZenTask',
     type: 'website',
   },
